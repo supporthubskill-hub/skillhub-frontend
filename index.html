@@ -616,7 +616,7 @@
             submit.disabled = true;
             submit.textContent = 'Procesando…';
             const controller = new AbortController();
-            const authTimeout = setTimeout(() => controller.abort(), 20000);
+            const authTimeout = setTimeout(() => controller.abort(), 60000);
             try {
                 const response = await fetch(`${API_URL}/api/auth/${isRegister ? 'register' : 'login'}`, {
                     method: 'POST',
