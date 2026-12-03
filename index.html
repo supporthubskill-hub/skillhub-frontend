@@ -615,22 +615,33 @@
             errorBox.textContent = '';
             submit.disabled = true;
             submit.textContent = 'Procesando…';
+            const controller = new AbortController();
+            const authTimeout = setTimeout(() => controller.abort(), 20000);
             try {
                 const response = await fetch(`${API_URL}/api/auth/${isRegister ? 'register' : 'login'}`, {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify(payload)
+                    body: JSON.stringify(payload),
+                    signal: controller.signal
                 });
                 const data = await response.json().catch(() => ({}));
                 if (!response.ok) throw new Error(data.error || 'No se pudo autenticar');
+                if (!data.token || !data.user) throw new Error('El servidor respondió de forma incompleta. Inténtalo de nuevo.');
                 session = data;
                 sessionStorage.setItem('skillhubSession', JSON.stringify(session));
                 updateAuthButton();
                 document.getElementById('authDialog').close();
                 if (session.user.role !== 'admin') refreshEmailVerificationStatus();
             } catch (error) {
-                errorBox.textContent = error.message;
+                if (error.name === 'AbortError') {
+                    errorBox.textContent = 'El servidor está tardando demasiado en responder. Espera un momento y vuelve a intentarlo.';
+                } else if (error instanceof TypeError) {
+                    errorBox.textContent = 'No se pudo conectar con el servidor. Comprueba la conexión e inténtalo de nuevo.';
+                } else {
+                    errorBox.textContent = error.message || 'No se pudo iniciar sesión. Inténtalo de nuevo.';
+                }
             } finally {
+                clearTimeout(authTimeout);
                 submit.disabled = false;
                 submit.textContent = 'Continuar';
             }
