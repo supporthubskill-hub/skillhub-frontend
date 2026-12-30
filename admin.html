@@ -13,6 +13,26 @@
     .commission-grid{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:end}.commission-grid label{display:block;font-weight:800;margin-bottom:6px}.commission-status{min-height:24px;margin-top:10px;font-weight:700}.preview{margin-top:8px;color:var(--muted)}
     dialog{padding:0;border:0;border-radius:20px;background:#fff;box-shadow:0 28px 80px rgba(15,23,42,.28);overflow:hidden;color:var(--text);width:min(92vw,560px)}dialog::backdrop{background:rgba(15,23,42,.58)}.dialog-body{padding:28px}.dialog-actions{display:flex;gap:12px;justify-content:flex-end;padding:18px 28px;border-top:1px solid var(--border)}.detail{width:min(94vw,760px);max-height:86vh}.detail-body{padding:22px;overflow:auto;max-height:68vh}.detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.detail-box,.mini{border:1px solid var(--border);border-radius:12px;padding:12px}.section-title{margin:20px 0 10px}.mini-list{display:flex;flex-direction:column;gap:8px}.case-details{white-space:pre-wrap;line-height:1.55}.case-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
     @media(max-width:760px){.grid,.health,.detail-grid{grid-template-columns:1fr}.bar{align-items:flex-start;flex-direction:column}.commission-grid{grid-template-columns:1fr}.commission-grid .btn{width:100%}}
+
+    /* Zeqviro Admin — matching original brand */
+    :root{--primary:#7445ef;--success:#159b79;--danger:#df4b68;--warning:#d28a27;--bg:#f7f5fc;--card:#fff;--text:#211a34;--muted:#817994;--border:#e9e3f2}
+    body{background:radial-gradient(ellipse at 8% 0%,rgba(147,111,255,.13),transparent 34%),var(--bg);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    header{background:rgba(255,255,255,.9);border-bottom:1px solid rgba(226,218,245,.85);backdrop-filter:blur(18px);box-shadow:0 8px 30px rgba(36,20,77,.045);padding:16px 22px}
+    .bar{max-width:1240px}.logo{display:flex;align-items:center;gap:10px;color:#24153f;font-size:1.45rem;letter-spacing:-.05em}
+    .logo:before{content:"Z";display:grid;place-items:center;width:36px;height:36px;border-radius:12px;color:#fff;background:linear-gradient(145deg,#a17aff,#6735e9 72%);box-shadow:0 7px 18px rgba(103,53,233,.28)}
+    main{max-width:1240px;margin:28px auto;padding:0 22px}
+    .card{border:1px solid var(--border);border-radius:20px;padding:22px;box-shadow:0 8px 28px rgba(42,26,78,.045)}
+    .stats{gap:15px}.stat{background:linear-gradient(145deg,#fff,#faf8ff);border:1px solid var(--border);border-radius:16px;padding:18px;text-align:left}.stat strong{color:#6338d9;font-size:1.7rem;letter-spacing:-.04em}
+    .health-box,.item,.detail-box,.mini{border:1px solid var(--border);border-radius:15px;background:#fff;padding:15px}
+    .grid{gap:18px}.list{gap:12px}.row{gap:10px}
+    .btn{border-radius:13px;padding:11px 16px;background:linear-gradient(135deg,#8055fa,#6338e5);box-shadow:0 7px 18px rgba(104,60,225,.15);transition:.18s ease}.btn:hover{transform:translateY(-1px);box-shadow:0 10px 22px rgba(104,60,225,.22)}
+    .btn.secondary{background:#eee9fa;color:#5a3ca0;box-shadow:none}.btn.success{background:linear-gradient(135deg,#19ae87,#118a70)}.btn.danger{background:linear-gradient(135deg,#ed647c,#d94360)}.btn.ghost{background:#fff;color:#5a3ca0;border:1px solid #e3daf4;box-shadow:none}
+    input,select,textarea{border:1px solid #e6e0f0;border-radius:12px;padding:12px 14px;background:#fff;color:#211a34}input:focus,select:focus,textarea:focus{outline:3px solid rgba(117,71,246,.13);border-color:#9878f4}
+    dialog{border-radius:22px;box-shadow:0 24px 90px rgba(16,8,34,.25)}.dialog-body{padding:26px}.dialog-actions{border-color:var(--border)}
+    .pill{padding:6px 10px;border-radius:999px}.pill.ok{background:#e3f8f0;color:#087755}.pill.bad{background:#fff0f2;color:#b72f4d}.pill.warn{background:#fff5e5;color:#a56813}
+    .section-title{letter-spacing:-.025em}.muted{color:#817994}
+    @media(max-width:760px){header{padding:12px 14px}.bar{gap:12px}.bar>.row{width:100%}.bar>.row .btn{flex:1;min-height:44px}main{margin:18px auto;padding:0 13px}.card{padding:16px;border-radius:17px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stat{padding:14px}.stat strong{font-size:1.45rem}.health{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.commission-grid{gap:10px}}
+
   </style>
 </head>
 <body>
