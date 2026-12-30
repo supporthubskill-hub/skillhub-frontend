@@ -30,7 +30,7 @@
 <dialog id="userDetailDialog" class="detail"><div class="dialog-body"><h3>Perfil administrativo del usuario</h3><div id="userDetailBody" class="detail-body"></div></div><div class="dialog-actions"><button id="closeUserDetail" class="btn ghost" type="button">Cerrar</button></div></dialog>
 <dialog id="caseDetailDialog" class="detail"><div class="dialog-body"><h3 id="caseDetailTitle">Detalle del caso</h3><div id="caseDetailBody" class="detail-body"></div></div><div class="dialog-actions"><button id="closeCaseDetail" class="btn ghost" type="button">Cerrar</button></div></dialog>
 <script>
-const API_URL='https://skillhub-backend-b5iy.onrender.com';
+const API_URL='https://skillhub-backend-1-3kpc.onrender.com';
 const session=JSON.parse(sessionStorage.getItem('skillhubSession')||'null');
 if(!session?.token||session?.user?.role!=='admin'){location.replace('/');}
 const $=id=>document.getElementById(id);
