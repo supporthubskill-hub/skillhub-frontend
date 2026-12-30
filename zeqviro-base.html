@@ -321,6 +321,8 @@
 
         const trustBar = `<div class="zeqviro-trust"><div class="zeqviro-trust-inner"><b>Zeqviro Beta</b><span>✓ Correo verificado</span><span>✓ Servicios y perfiles</span><span>✓ Reservas y chat</span><span>Pagos reales todavía desactivados</span></div></div>`;
         html = html.replace('</header>', '</header>' + trustBar);
+        const communityFooter = `<section class="zeqviro-community" aria-label="Comunidad Zeqviro"><div class="zeqviro-community-inner"><div><strong>Construye algo grande con Zeqviro.</strong><p>Muy pronto podrás seguir nuestras novedades y conectar con la comunidad en nuestros canales oficiales.</p></div><div class="zeqviro-community-tags"><span>Comunidad</span><span>Novedades</span><span>Próximamente</span></div></div></section>`;
+        html = html.replace('</body>', communityFooter + '</body>');
 
         document.open();
         document.write(html);
