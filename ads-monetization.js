@@ -6,7 +6,7 @@
   'use strict';
 
   const ADSENSE = {
-    publisherId: '', // Ejemplo: ca-pub-1234567890123456
+    publisherId: 'ca-pub-9826582008998476',
     slotId: ''       // ID de la unidad de anuncio adaptable
   };
 
@@ -34,7 +34,7 @@
     wrapper.appendChild(ad);
     results.insertAdjacentElement('afterend', wrapper);
 
-    if (!document.querySelector('script[data-zeqviro-adsense]')) {
+    if (!document.querySelector('script[data-zeqviro-adsense]') && !Array.from(document.scripts).some(item => item.src.includes('adsbygoogle.js?client=' + ADSENSE.publisherId))) {
       const script = document.createElement('script');
       script.async = true;
       script.crossOrigin = 'anonymous';
