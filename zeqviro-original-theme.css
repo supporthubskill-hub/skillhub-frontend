@@ -1,0 +1,95 @@
+/* Zeqviro — original visual system */
+:root{--primary:#7445ef;--primary-hover:#5f32d8;--success:#159b79;--danger:#df4b68;--bg:#f7f5fc;--card-bg:#fff;--text:#211a34;--border:#e9e3f2;--warning:#d28a27}
+html,body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+body{background:radial-gradient(ellipse at 8% 0%,rgba(147,111,255,.13),transparent 34%),var(--bg);color:var(--text);padding-bottom:104px}
+header{background:rgba(255,255,255,.88);border-bottom:1px solid rgba(226,218,245,.85);padding:14px 22px;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 8px 30px rgba(36,20,77,.045)}
+.nav-container{max-width:1240px;min-height:48px}
+.logo{display:inline-flex;align-items:center;gap:10px;color:#24153f!important;font-size:1.48rem!important;letter-spacing:-.06em;font-weight:900!important}
+.logo:before{content:"Z";display:grid;place-items:center;width:36px;height:36px;border-radius:12px;color:#fff;font-size:1.15rem;letter-spacing:-.04em;background:linear-gradient(145deg,#a17aff,#6735e9 72%);box-shadow:0 7px 18px rgba(103,53,233,.28)}
+.logo:after{content:none!important}
+.header-actions{gap:9px}
+.icon-btn{border:1px solid #e9e3f5;background:#fff;padding:9px 13px;border-radius:13px;font-weight:650;transition:.2s ease}
+.icon-btn:hover{border-color:#b9a5f8;box-shadow:0 5px 18px rgba(117,71,246,.18);transform:translateY(-1px)}
+.tab-content{max-width:1240px;margin:26px auto;padding:0 22px}
+#tab-search{margin-top:22px}
+.marketplace-hero{position:relative;overflow:hidden;border:1px solid #e2d9fa!important;border-radius:28px!important;padding:clamp(28px,5vw,58px)!important;color:#fff;background:linear-gradient(118deg,#21143f 0%,#39206f 54%,#7547f6 100%)!important;box-shadow:0 24px 65px rgba(54,30,105,.2)!important}
+.marketplace-hero:after{background:rgba(255,255,255,.08)!important;box-shadow:0 0 0 35px rgba(255,255,255,.035),0 0 0 75px rgba(255,255,255,.025)}
+.marketplace-eyebrow,.marketplace-section-kicker{color:#cbbaff!important;letter-spacing:.16em}
+.marketplace-hero h1{font-size:clamp(2.1rem,5vw,3.6rem)!important;letter-spacing:-.055em!important}
+.marketplace-hero-copy>p{color:#e2d9ff!important}
+.marketplace-confidence>div{background:rgba(255,255,255,.11)!important;border-color:rgba(255,255,255,.18)!important;color:#fff!important;backdrop-filter:blur(12px)}
+.marketplace-confidence span{color:#e2d9ff!important}
+.marketplace-hero-actions .btn{border-radius:14px!important}
+.marketplace-secondary{background:rgba(255,255,255,.12)!important;color:#fff!important;border:1px solid rgba(255,255,255,.25)!important}
+.marketplace-categories button{border-radius:999px!important;padding:10px 15px!important;border-color:#e8e0f6!important;font-weight:750!important;transition:.2s ease}
+.marketplace-categories button:hover{border-color:#a88df7!important;background:#f2edff!important;color:#5f32d8!important}
+#tab-search>.card,.card{border:1px solid var(--border);border-radius:20px;box-shadow:0 8px 28px rgba(42,26,78,.045)}
+#tab-search>.card{padding:20px!important}
+#tab-search input,#tab-search select{border-radius:13px!important;min-height:48px;border-color:#e6e0f0;background:#fff;color:#211a34}
+#tab-search input:focus,#tab-search select:focus,input:focus,select:focus,textarea:focus{outline:3px solid rgba(117,71,246,.13);border-color:#9878f4}
+#servicesGrid{gap:20px!important}
+.service-card{border:1px solid var(--border)!important;border-radius:20px!important;padding:20px!important;min-height:225px;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.service-card:hover{transform:translateY(-5px);border-color:#cbbafa!important;box-shadow:0 18px 40px rgba(68,42,126,.12)!important}
+.service-card h3,.service-card h4{font-size:1.08rem;letter-spacing:-.02em;line-height:1.4}
+.service-card .price,.price{color:#6d3de7!important;font-size:1.25rem;font-weight:850}
+.service-meta{color:#817994}
+.btn{border-radius:13px!important;padding:12px 16px!important;font-weight:750!important;background:linear-gradient(135deg,#8055fa,#6338e5)!important;box-shadow:0 7px 18px rgba(104,60,225,.17);transition:transform .18s ease,box-shadow .18s ease}
+.btn:hover{transform:translateY(-1px);box-shadow:0 10px 22px rgba(104,60,225,.24)}
+.btn-secondary{background:#f0ecfb!important;color:#5a3ca0!important;box-shadow:none!important}
+.btn-success{background:linear-gradient(135deg,#19ae87,#118a70)!important}
+.btn-danger{background:linear-gradient(135deg,#ed647c,#d94360)!important}
+input,select,textarea{border:1px solid #e6e0f0;border-radius:12px;padding:12px 14px}
+.bottom-nav{left:50%;transform:translateX(-50%);bottom:14px;width:min(720px,calc(100% - 28px));padding:9px;gap:5px;border:1px solid rgba(226,218,245,.9);border-radius:22px;background:rgba(255,255,255,.91);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);box-shadow:0 12px 42px rgba(35,20,69,.16)}
+.nav-item{min-height:52px;gap:3px;border-radius:15px;font-size:.72rem;opacity:.72;transition:.2s ease}
+.nav-item span{font-size:1.25rem}
+.nav-item.active{color:#6b3de8!important;background:#f0ebff!important;opacity:1}
+.stats-grid{gap:15px}
+.stat-box{border:1px solid var(--border);border-radius:16px;padding:18px;background:linear-gradient(145deg,#fff,#faf8ff)}
+.messages-layout{gap:18px}
+.conversation-list,.chat-box{border:1px solid var(--border);border-radius:16px}
+.conversation-item{padding:15px}
+dialog{border-radius:22px;box-shadow:0 24px 90px rgba(16,8,34,.25)}
+.dialog-body{padding:26px}
+.profile-progress-card,.my-service,.profile-service-card{border-radius:16px}
+.public-profile-avatar{border-color:#fff}
+.zeqviro-community{max-width:1240px;margin:28px auto 118px;padding:0 22px}
+.zeqviro-community-inner{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 28px;border:1px solid #e9e2f6;border-radius:22px;background:linear-gradient(110deg,#fff,#f5f0ff)}
+.zeqviro-community strong{display:block;color:#2c1b4b;font-size:1.02rem}
+.zeqviro-community p{margin-top:5px;color:#817994;font-size:.88rem}
+.zeqviro-community-tags{display:flex;gap:8px;flex-wrap:wrap}
+.zeqviro-community-tags span{padding:9px 13px;border-radius:999px;background:#eee8ff;color:#6038bd;font-size:.78rem;font-weight:750}
+body.dark-mode{--bg:#100c1d;--card-bg:#1b1530;--text:#f5f0ff;--border:#34294b}
+body.dark-mode header{background:rgba(24,18,42,.92);border-color:#34294b}
+body.dark-mode .logo{color:#fff!important}
+body.dark-mode .icon-btn,body.dark-mode input,body.dark-mode select,body.dark-mode textarea{background:#211a36;color:#f5f0ff;border-color:#403458}
+body.dark-mode .bottom-nav{background:rgba(28,21,47,.95);border-color:#403458}
+body.dark-mode .nav-item.active{background:#35265b!important;color:#c8b4ff!important}
+body.dark-mode .service-card,body.dark-mode .card{background:#1b1530;border-color:#34294b}
+body.dark-mode .stat-box{background:#211a36;border-color:#403458}
+body.dark-mode .zeqviro-community-inner{background:#1b1530;border-color:#34294b}
+body.dark-mode .zeqviro-community strong{color:#f5f0ff}
+@media(max-width:700px){
+ body{padding-bottom:100px}
+ header{padding:11px 13px}
+ .logo{font-size:1.25rem!important}
+ .logo:before{width:33px;height:33px}
+ .header-actions{gap:5px}
+ .icon-btn{min-height:42px;padding:7px 9px;font-size:.78rem}
+ .tab-content{margin:17px auto;padding:0 13px}
+ .marketplace-hero{padding:23px 19px!important;border-radius:22px!important;grid-template-columns:1fr!important;gap:12px!important}
+ .marketplace-hero h1{font-size:1.85rem!important}
+ .marketplace-hero-copy>p{font-size:.9rem}
+ .marketplace-hero-actions{flex-direction:column}
+ .marketplace-hero-actions .btn{width:100%;min-height:44px}
+ .marketplace-confidence{display:none}
+ .marketplace-categories{margin-right:-10px;padding-right:10px}
+ #tab-search>.card{padding:15px!important}
+ #servicesGrid{grid-template-columns:1fr!important}
+ .service-card{border-radius:18px!important}
+ .bottom-nav{bottom:max(9px,env(safe-area-inset-bottom));width:calc(100% - 18px);padding:6px 4px;border-radius:18px}
+ .nav-item{min-height:50px;font-size:.66rem}
+ .nav-item span{font-size:1.15rem}
+ .zeqviro-community{margin:22px auto 100px;padding:0 13px}
+ .zeqviro-community-inner{align-items:flex-start;flex-direction:column;padding:20px}
+ .dialog-actions{flex-direction:column-reverse}
+}
