@@ -1,0 +1,26 @@
+/* Publicidad discreta: solo aparece cuando AdSense está configurado. */
+.zeqviro-ad-slot {
+  width: min(100%, 970px);
+  min-height: 0;
+  margin: 22px auto 26px;
+  padding: 8px 12px 12px;
+  overflow: hidden;
+  border: 1px solid var(--border, #e2e8f0);
+  border-radius: 12px;
+  background: var(--card-bg, #fff);
+}
+.zeqviro-ad-label {
+  display: block;
+  margin-bottom: 6px;
+  color: #64748b;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-align: right;
+  text-transform: uppercase;
+}
+.zeqviro-ad-slot ins { min-height: 90px; }
+@media (max-width: 600px) {
+  .zeqviro-ad-slot { margin: 16px auto 20px; padding: 6px 8px 10px; border-radius: 10px; }
+  .zeqviro-ad-slot ins { min-height: 80px; }
+}
